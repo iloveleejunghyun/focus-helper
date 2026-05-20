@@ -1,0 +1,14 @@
+{
+  "id": "focus-helper",
+  "name": "focus-helper",
+  "displayName": "专注力训练",
+  "version": "1.0.0",
+  "description": "帮助孩子训练持续注意力的数学练习 app",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {},
+  "engines": {
+    "HBuilderX": "^3.1.0"
+  }
+}

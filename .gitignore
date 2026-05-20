@@ -1,0 +1,13 @@
+# HBuilderX 构建输出
+unpackage/
+
+# 本地 Claude 配置
+.claude/
+
+# macOS
+.DS_Store
+
+# 编辑器
+.vscode/
+*.suo
+*.user
